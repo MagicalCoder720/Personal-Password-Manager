@@ -1,0 +1,13 @@
+Password Manager Program
+Uses:
+1.Dictionary
+2.Loops
+3.Conditional
+4.Module:random
+5.File Handling
+
+Website : Password
+
+file:read/write operations
+
+Real world use cases
